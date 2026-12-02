@@ -4,3 +4,4 @@
 
 - [项目说明](project.md)
 - [资料收录规则](collection.md)
+- [知识体系建设与演化规范（RL-KS v0.1.0）](knowledge-specification.md)
