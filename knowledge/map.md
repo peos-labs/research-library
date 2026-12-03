@@ -1,9 +1,9 @@
 # 知识地图
 
 - 状态：初始框架已开始填充；当前知识节点均保留认识状态及证据边界。
-- 日期：2026-12-02。
+- 更新日期：2026-12-03。
 - 依据：[项目目标](../docs/project.md)与[知识体系建设规范](../docs/knowledge-specification.md)。
-- 当前覆盖：K03、K04、K07、K14 具有初步关联节点；其他领域仍为研究入口，不代表领域覆盖率。
+- 当前覆盖：K03、K04、K06、K07、K08、K09、K14 具有初步关联节点；其他领域仍为研究入口，不代表领域覆盖率。
 
 ## 研究领域
 
@@ -40,5 +40,7 @@
 | KN-002 | [历史投入与未来工程选择](forward-looking-engineering-choice.md) | K04、K03 |
 | KN-003 | [承诺升级：风险线索与证据边界](escalation-evidence.md) | K03、K14 |
 | KN-004 | [工程目标动态评价模型](engineering-goal-reassessment.md) | K03、K04、K07、K14 |
+| KN-005 | [信息获取、行动选择与研究停止](decision-information-value.md) | K03、K04、K06、K14 |
+| KN-006 | [非成功及未完成活动的整体评价](non-success-engineering-evaluation.md) | K07、K08、K09、K14 |
 
-见[首轮研究记录](../records/2026-12-02-first-knowledge-reuse.md)。当前模型及认识仍待实际使用验证；下一轮根据使用反馈或实际知识需求深化，不要求填满领域。
+首批四节点已有[一次实际跨项目使用反馈](../records/2026-12-02-first-knowledge-reuse.md)，不是独立实证或净收益证据。新增两节点回应该反馈中的研究缺口；比较及构造检查见[专题研究](../reviews/2026-12-03-decision-and-outcome-evaluation.md)。下一轮根据实际需求深化或前瞻试用，不要求填满领域。

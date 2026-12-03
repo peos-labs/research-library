@@ -15,4 +15,4 @@
 
 可量化时比较各选项未来净收益，不能可靠量化时保留定性判断、关键假设及可能改变排序的条件。必要义务和风险限制不能通过正收益抵销。暂停有等待成本，也可能保留选择价值；不能将零继续投入设为默认最优。
 
-与 [KN-001](bounded-engineering-decision.md)、[KN-004](engineering-goal-reassessment.md) 关联，支持 PEOS T02。贡献为明确整体评价和前瞻选择的不同口径；预期避免沉没成本误用。实际收益尚未确认。
+与 [KN-001](bounded-engineering-decision.md)、[KN-004](engineering-goal-reassessment.md) 关联，支持 PEOS T02。贡献为明确整体评价和前瞻选择的不同口径；预期避免沉没成本误用。已有[一次规范研究中的实际使用反馈](../records/2026-12-02-first-knowledge-reuse.md)，证据针对固定提交 5e0ee83；本节点的独立作用及经济效果尚未确认。跨活动的整体评价边界另见 [KN-006](non-success-engineering-evaluation.md)。

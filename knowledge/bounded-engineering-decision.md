@@ -15,4 +15,4 @@
 
 上述是本库结合有限理性与工程需求形成的解释，不是 Simon 论文的直接规范要求。必要安全、质量、履约及授权约束优先；不能以认知有限为理由掩盖已知重大风险或逃避责任。
 
-与 [KN-002](forward-looking-engineering-choice.md)、[KN-004](engineering-goal-reassessment.md) 共同支持 PEOS T01/T04。贡献为组织决策时点、依据及修正关系；预期改善生命周期决策表达。实际收益尚未确认。
+与 [KN-002](forward-looking-engineering-choice.md)、[KN-004](engineering-goal-reassessment.md) 共同支持 PEOS T01/T04。贡献为组织决策时点、依据及修正关系；预期改善生命周期决策表达。已有[一次规范研究中的实际使用反馈](../records/2026-12-02-first-knowledge-reuse.md)，证据针对固定提交 5e0ee83；尚无本节点独立作用、工程质量或净收益的可靠评价。信息获取的进一步判断见 [KN-005](decision-information-value.md)。
