@@ -6,3 +6,5 @@
 - [2026-12-02 知识体系建设规范初始记录](2026-12-02-knowledge-system.md)
 - [2026-12-02 首轮知识生产与复用验证](2026-12-02-first-knowledge-reuse.md)
 - [2026-12-03 补充信息与非成功活动评价研究](2026-12-03-decision-and-outcome-research.md)
+
+- [2026-12-03 第二次知识复用反馈及有限反向研究](2026-12-03-second-knowledge-reuse.md)

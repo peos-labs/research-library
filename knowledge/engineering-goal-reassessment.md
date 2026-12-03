@@ -56,4 +56,4 @@
 
 2026-12-02，PEOS 规范修订研究已使用本节点固定版本 [5e0ee83](https://github.com/peos-labs/research-library/blob/5e0ee83178282012b7a4a44decdb52a7b4f8df35/knowledge/engineering-goal-reassessment.md)，并与既有条款及 Maque 原始暂停记录作回顾性检查。具体取舍与边界见[首轮使用反馈](../records/2026-12-02-first-knowledge-reuse.md)：部分判断维度被采用，重复增加既有允许行为的候选被排除。该证据不证明此前暂停最优，也不证明模型带来净收益。
 
-2026-12-03 补充的 KN-005/KN-006 尚无消费方使用证据；不得把旧版的引用扩大为本轮新内容已经验证。后续优先在真实需求出现时前瞻检查方法帮助，不据此恢复 Maque 或将模型直接升格为核心规范。
+2026-12-03 补充的 KN-005/KN-006 已有[第二次知识复用反馈](../records/2026-12-03-second-knowledge-reuse.md)；使用证据针对其固定版本 bac8b2e，不得把旧版引用扩大为新内容已经验证。后续优先在真实需求出现时前瞻检查方法帮助，不据此恢复 Maque 或将模型直接升格为核心规范。

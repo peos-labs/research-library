@@ -43,4 +43,4 @@
 | KN-005 | [信息获取、行动选择与研究停止](decision-information-value.md) | K03、K04、K06、K14 |
 | KN-006 | [非成功及未完成活动的整体评价](non-success-engineering-evaluation.md) | K07、K08、K09、K14 |
 
-首批四节点已有[一次实际跨项目使用反馈](../records/2026-12-02-first-knowledge-reuse.md)，不是独立实证或净收益证据。新增两节点回应该反馈中的研究缺口；比较及构造检查见[专题研究](../reviews/2026-12-03-decision-and-outcome-evaluation.md)。下一轮根据实际需求深化或前瞻试用，不要求填满领域。
+首批四节点已有[一次实际跨项目使用反馈](../records/2026-12-02-first-knowledge-reuse.md)，不是独立实证或净收益证据。KN-005/KN-006 回应该反馈中的研究缺口，并已有[第二次实际使用反馈](../records/2026-12-03-second-knowledge-reuse.md)，固定使用版本与实际净收益边界见各节点。新研究：[规范增量判别与低负担反向检查](../reviews/2026-12-03-normative-delta-review.md)；未增设节点。后续根据实际问题或反馈推进，不要求填满领域。

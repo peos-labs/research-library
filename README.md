@@ -8,7 +8,7 @@
 - 拟采用规范：PEOS v0.2.0（初始化时尚未发布，待可用后重新评价并确认采用）。
 - 当前实际采用：[PEOS v0.1.0](https://github.com/peos-labs/peos/blob/v0.1.0/文档/03-PEOS规范/PEOS核心规范.md)；2026-12-03 核对发布引用后仍未见 v0.2.0，不声明已符合 v0.2.0。
 - 实现方式：Git + Markdown，按实际需求渐进演化，不预设数据库或专用管理系统。
-- 当前状态：六个候选知识节点；首批四节点已有一次实际跨项目使用及反馈，工程效果与净收益仍待验证。新增信息获取与非成功活动评价方法尚待真实使用。
+- 当前状态：六个候选知识节点，已记录两次实际跨项目使用反馈；各节点的独立工程效果与净收益仍待验证。
 
 ## 研究范围
 
@@ -18,7 +18,7 @@
 
 以可演化知识体系为研究对象，获取资料后与已有知识比较，按实际贡献决定补充、修正、扩展、保留争议或不收录；保留必要来源、简述、贡献及收益，形成持续反馈闭环。参见[知识体系建设与演化规范](docs/knowledge-specification.md)。
 
-当前可从[知识地图](knowledge/map.md)按问题阅读；本轮研究见[信息获取与非成功活动评价](reviews/2026-12-03-decision-and-outcome-evaluation.md)，既有实际使用证据见[首轮研究与反馈](records/2026-12-02-first-knowledge-reuse.md)。
+当前可从[知识地图](knowledge/map.md)按问题阅读；本轮研究见[规范增量判别与低负担反向检查](reviews/2026-12-03-normative-delta-review.md)，使用证据见[首轮反馈](records/2026-12-02-first-knowledge-reuse.md)及[第二次反馈](records/2026-12-03-second-knowledge-reuse.md)。
 
 ## 目录
 

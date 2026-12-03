@@ -2,7 +2,7 @@
 
 - 标识：KN-006。
 - 领域：K07 工程管理、K08 工程优化、K09 工程信息、K14 研究方法。
-- 状态：本库综合的候选评价方法；仅完成来源比较与构造情景检查，未验证 PEOS 效果。
+- 状态：本库综合的候选评价方法；已完成来源比较、构造情景检查及一次实际规范研究使用反馈，未验证 PEOS 效果。
 - 来源：[Magenta Book 2026](../standards/hm-treasury-magenta-book-2026.md)；历史与未来成本口径见 [KN-002](forward-looking-engineering-choice.md)。
 - 研究关联：[KN-004](engineering-goal-reassessment.md)、[KN-005](decision-information-value.md)；回应 PEOS 使用方提出的样本范围、观察周期及可比性问题。
 
@@ -34,3 +34,7 @@
 失败后得到可复用脚本，只能先记录产物；没有后续使用证据时不计作实际节省。一次暂停可能保护资源，也可能增加延迟成本，不能仅据状态评价好坏。到观察截止仍在进行的项目须保留其信息状态；若研究的是期限内达标，应预先定义期限及标准，仍不将未达标等同于技术失败。
 
 贡献是为非成功及未完成活动建立范围、时点、成本和归因边界，补充 KN-004 只面向当前行动选择的局限。预期帮助 PEOS 的整体评价避免按结局选择样本，以及混同知识产出、实际使用和经济效果。构造检查见[专题研究](../reviews/2026-12-03-decision-and-outcome-evaluation.md)；前瞻试用、独立评价及实际净收益仍未确认。
+
+## 使用反馈（2026-12-03）
+
+PEOS [固定草案 5cef9af §11.2](https://github.com/peos-labs/peos/blob/5cef9afe26da5a3ee5719cd87fccf9d8eafbb3a3/文档/工程记录/2026-12-02-核心规范修订.md) 实际读取并部分采用本节点 [bac8b2e](https://github.com/peos-labs/research-library/blob/bac8b2ec024f4da02394c5a8e7f1025933c3f028/knowledge/non-success-engineering-evaluation.md)，将 T03 的候选规范落在评价范围及证据局限，而非扩大所有活动记录义务；详见[第二次知识复用反馈](../records/2026-12-03-second-knowledge-reuse.md)。实际工程效果及净收益尚未确认。利用已有状态处理未知、避免虚假精度的构造例子见[专题研究](../reviews/2026-12-03-normative-delta-review.md)，不改变本节点的候选方法性质。

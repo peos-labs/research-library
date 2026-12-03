@@ -2,7 +2,7 @@
 
 - 标识：KN-005。
 - 领域：K03 决策科学、K04 工程经济学、K06 系统工程、K14 研究方法。
-- 状态：本库综合的候选方法；相关指南段落已核验，构造情景已检查，工程效果待验证。
+- 状态：本库综合的候选方法；相关指南段落已核验，构造情景已检查，已有一次实际规范研究使用反馈；工程效果待验证。
 - 来源：[NASA 决策分析](../standards/nasa-decision-analysis.md)。
 - 研究关联：[KN-001](bounded-engineering-decision.md)、[KN-002](forward-looking-engineering-choice.md)、[KN-004](engineering-goal-reassessment.md)；回应[首轮使用反馈](../records/2026-12-02-first-knowledge-reuse.md)中的补充信息问题。
 
@@ -32,4 +32,8 @@
 
 [专题研究](../reviews/2026-12-03-decision-and-outcome-evaluation.md)比较了完美信息、有误差信息、无信息增量及延迟成本的构造例子。它们检查计算和语义边界，不证明研究策略有效，也不提供任何实际项目的概率。
 
-对 KN-004 的增量是把“什么未知可能改变选择”展开为可执行的有限研究问题，并明确停止、延迟及信息可靠性的关系。预期减少无法影响当前决策的重复研究；尚无前瞻使用或净收益证据。
+对 KN-004 的增量是把“什么未知可能改变选择”展开为可执行的有限研究问题，并明确停止、延迟及信息可靠性的关系。预期减少无法影响当前决策的重复研究；尚无独立前瞻性干预或净收益证据。
+
+## 使用反馈（2026-12-03）
+
+PEOS [固定草案 5cef9af §11.2](https://github.com/peos-labs/peos/blob/5cef9afe26da5a3ee5719cd87fccf9d8eafbb3a3/文档/工程记录/2026-12-02-核心规范修订.md) 实际读取并部分采用本节点 [bac8b2e](https://github.com/peos-labs/research-library/blob/bac8b2ec024f4da02394c5a8e7f1025933c3f028/knowledge/decision-information-value.md)，将研究收敛到影响条文与规范强度的未知，排除统一阈值及强制计算；详见[第二次知识复用反馈](../records/2026-12-03-second-knowledge-reuse.md)。没有独立复核或净收益数据。此处仅更新使用状态，不将原候选方法认定为已验证有效。对候选规则增量的进一步反向检查见[专题研究](../reviews/2026-12-03-normative-delta-review.md)。
